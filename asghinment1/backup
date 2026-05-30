@@ -1,0 +1,13 @@
+10_copycontent.sh 22 -rw-rw-r--
+11_user_lastlog.sh 109 -rw-rw-r--
+1_date.sh 269 -rw-rw-r--
+2_renamed.sh 402 -rw-rw-r--
+3_count.sh 262 -rw-rw-r--
+4_comndline.sh 139 -rw-rw-r--
+5_user.sh 659 -rw-rw-r--
+6_backup.sh 530 -rw-rw-r--
+7_comandcount.sh 701 -rw-rw-r--
+8_who.sh 331 -rw-rw-r--
+9_sorted.sh 16 -rw-rw-r--
+bfhff.txt 6 -rw-rw-r--
+user.txt 6 -rw-rw-r--
